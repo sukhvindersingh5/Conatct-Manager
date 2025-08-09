@@ -1,0 +1,26 @@
+{
+  "name": "contact",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "connect-mongo": "^5.1.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "ins": "^0.0.0",
+    "mongo-connect": "^0.0.6",
+    "mongoose": "^8.16.0",
+    "nodemon": "^3.1.10",
+    "session": "^0.1.0",
+    "sessions": "^0.0.2-7"
+  },
+  "devDependencies": {},
+  "description": ""
+}
